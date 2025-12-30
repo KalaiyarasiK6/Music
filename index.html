@@ -21,7 +21,7 @@ body{
   color:white;
 }
 
-/* hide radio buttons */
+
 input{ display:none; }
 
 .container{
@@ -29,7 +29,6 @@ input{ display:none; }
   gap:30px;
 }
 
-/* SONG LIST */
 .list{
   display:flex;
   flex-direction:column;
@@ -47,7 +46,7 @@ input{ display:none; }
   font-weight:bold;
 }
 
-/* PLAYER */
+
 .player{
   width:320px;
   background:#181818;
@@ -55,14 +54,14 @@ input{ display:none; }
   padding:20px;
 }
 
-/* HEADER */
+
 .header{
   display:flex;
   justify-content:space-between;
   margin-bottom:20px;
 }
 
-/* ALBUM */
+
 .album{
   position:relative;
   height:200px;
@@ -82,7 +81,7 @@ input{ display:none; }
 #s1:checked ~ .container .img1{ opacity:1; }
 #s2:checked ~ .container .img2{ opacity:1; }
 
-/* INFO */
+
 .info{
   text-align:center;
 }
@@ -105,7 +104,7 @@ input{ display:none; }
   margin-top:5px;
 }
 
-/* PROGRESS */
+
 .progress{
   height:4px;
   background:#333;
@@ -118,7 +117,7 @@ input{ display:none; }
   background:#1db954;
 }
 
-/* CONTROLS */
+
 .controls{
   display:flex;
   justify-content:center;
@@ -144,19 +143,19 @@ input{ display:none; }
 
 <body>
 
-<!-- SONG SWITCH -->
+
 <input type="radio" name="song" id="s1" checked>
 <input type="radio" name="song" id="s2">
 
 <div class="container">
 
-  <!-- SONG LIST -->
+
   <div class="list">
     <label for="s1">🎵 Blinding Lights</label>
     <label for="s2">🎵 Perfect</label>
   </div>
 
-  <!-- PLAYER -->
+ 
   <div class="player">
 
     <div class="header">
