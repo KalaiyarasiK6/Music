@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>2 Song Music UI</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  height:100vh;
+  background:#0f0f0f;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+}
+
+/* hide radio buttons */
+input{ display:none; }
+
+.container{
+  display:flex;
+  gap:30px;
+}
+
+/* SONG LIST */
+.list{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.list label{
+  cursor:pointer;
+  color:#aaa;
+}
+
+#s1:checked ~ .container label[for="s1"],
+#s2:checked ~ .container label[for="s2"]{
+  color:#1db954;
+  font-weight:bold;
+}
+
+/* PLAYER */
+.player{
+  width:320px;
+  background:#181818;
+  border-radius:20px;
+  padding:20px;
+}
+
+/* HEADER */
+.header{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:20px;
+}
+
+/* ALBUM */
+.album{
+  position:relative;
+  height:200px;
+  margin-bottom:20px;
+}
+
+.album img{
+  width:200px;
+  height:200px;
+  border-radius:12px;
+  position:absolute;
+  left:50%;
+  transform:translateX(-50%);
+  opacity:0;
+}
+
+#s1:checked ~ .container .img1{ opacity:1; }
+#s2:checked ~ .container .img2{ opacity:1; }
+
+/* INFO */
+.info{
+  text-align:center;
+}
+
+.info h2,
+.info p{ display:none; }
+
+#s1:checked ~ .container .t1,
+#s1:checked ~ .container .a1{
+  display:block;
+}
+
+#s2:checked ~ .container .t2,
+#s2:checked ~ .container .a2{
+  display:block;
+}
+
+.info p{
+  color:#aaa;
+  margin-top:5px;
+}
+
+/* PROGRESS */
+.progress{
+  height:4px;
+  background:#333;
+  margin:20px 0;
+}
+
+.bar{
+  width:40%;
+  height:100%;
+  background:#1db954;
+}
+
+/* CONTROLS */
+.controls{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+}
+
+.controls button{
+  background:none;
+  border:none;
+  color:white;
+  font-size:22px;
+}
+
+.play{
+  background:#1db954;
+  width:55px;
+  height:55px;
+  border-radius:50%;
+  color:black;
+}
+</style>
+</head>
+
+<body>
+
+<!-- SONG SWITCH -->
+<input type="radio" name="song" id="s1" checked>
+<input type="radio" name="song" id="s2">
+
+<div class="container">
+
+  <!-- SONG LIST -->
+  <div class="list">
+    <label for="s1">🎵 Blinding Lights</label>
+    <label for="s2">🎵 Perfect</label>
+  </div>
+
+  <!-- PLAYER -->
+  <div class="player">
+
+    <div class="header">
+      <span>←</span>
+      <h3>Now Playing</h3>
+      <span>⋮</span>
+    </div>
+
+    <div class="album">
+      <img src="21.png" class="img1">
+      <img src="22.jpg" class="img2">
+    </div>
+
+    <div class="info">
+      <h2 class="t1">Blinding Lights</h2>
+      <h2 class="t2">Perfect</h2>
+
+      <p class="a1">The Weeknd</p>
+      <p class="a2">Ed Sheeran</p>
+    </div>
+
+    <div class="progress">
+      <div class="bar"></div>
+    </div>
+
+    <div class="controls">
+      <button>⏮</button>
+      <button class="play">▶</button>
+      <button>⏭</button>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
